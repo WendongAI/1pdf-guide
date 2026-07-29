@@ -12,6 +12,8 @@
   ·
   <a href="docs/tool-catalog.md">浏览全部工具</a>
   ·
+  <a href="docs/mcp-server.md">在 AI 工具中使用</a>
+  ·
   <a href="README.md">English</a>
 </p>
 
@@ -37,6 +39,43 @@
 3. 执行任务并下载结果。
 
 本地浏览器工具无需注册账号。
+
+## 在 ChatGPT、Codex、Claude 和 Cursor 中使用
+
+独立开源项目
+[`onepdf-mcp-server`](https://github.com/WendongAI/onepdf-mcp-server)
+通过 MCP 向 ChatGPT 桌面版、Codex、Claude、Cursor 等 AI 客户端提供
+**97 个 PDF 操作**。
+
+Codex 安装：
+
+```bash
+codex mcp add 1pdf -- npx -y onepdf-mcp-server
+```
+
+Claude Code 安装：
+
+```bash
+claude mcp add 1pdf -- npx -y onepdf-mcp-server
+```
+
+重启 AI 客户端后，先确认连接：
+
+```text
+请调用 1PDF 的 system_status 工具，告诉我当前有哪些 PDF 能力可用。
+```
+
+然后可以直接使用自然语言：
+
+```text
+请用 1PDF 按顺序合并 /Users/me/Documents/cover.pdf 和
+/Users/me/Documents/report.pdf，把结果保存为
+/Users/me/Documents/final-report.pdf，并告诉我准确的输出路径。
+```
+
+还可以要求 AI 提取指定页面、搜索 PDF、删除元数据、转换格式或对比两个版本。完整的
+客户端配置、Prompt 示例、输出位置、故障排查和隐私边界请查看
+[MCP 使用指南](docs/mcp-server.md)。
 
 ## 当前覆盖范围
 
@@ -77,4 +116,3 @@
 
 该许可只覆盖本仓库内容，不包含未在此公开的 1PDF 网站应用源码，也不授予对 1PDF
 名称和视觉标识的使用权。
-

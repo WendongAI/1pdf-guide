@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://1pdf.best"><img alt="Website" src="https://img.shields.io/badge/use_1PDF-1pdf.best-6d28d9"></a>
   <img alt="PDF tools documented" src="https://img.shields.io/badge/PDF_tools-86-4f46e5">
+  <a href="https://www.npmjs.com/package/onepdf-mcp-server"><img alt="1PDF MCP Server on npm" src="https://img.shields.io/npm/v/onepdf-mcp-server?label=MCP%20server&color=7c3aed"></a>
   <img alt="Original files stay local for browser tools" src="https://img.shields.io/badge/browser_tools-local_processing-059669">
   <a href="LICENSE"><img alt="Documentation license" src="https://img.shields.io/badge/docs_license-CC_BY_4.0-2563eb"></a>
 </p>
@@ -20,6 +21,8 @@
   <a href="docs/tool-catalog.md">Browse all tools</a>
   ·
   <a href="docs/getting-started.md">Get started</a>
+  ·
+  <a href="docs/mcp-server.md">Use with AI tools</a>
   ·
   <a href="README.zh-CN.md">简体中文</a>
 </p>
@@ -51,6 +54,51 @@ workflows.
 3. Review the options, run the task, and download the result.
 
 No account is required for the local browser tools.
+
+## Use 1PDF inside AI tools
+
+The separate open-source
+[`onepdf-mcp-server`](https://github.com/WendongAI/onepdf-mcp-server) gives ChatGPT desktop,
+Codex, Claude, Cursor, and other MCP clients **97 PDF operations** through natural language.
+
+Install it in Codex:
+
+```bash
+codex mcp add 1pdf -- npx -y onepdf-mcp-server
+```
+
+Or in Claude Code:
+
+```bash
+claude mcp add 1pdf -- npx -y onepdf-mcp-server
+```
+
+Restart the AI client, then ask it to verify the connection:
+
+```text
+Use the 1PDF system_status tool and tell me which PDF capabilities are available.
+```
+
+Now use normal instructions with explicit local paths:
+
+```text
+Use 1PDF to merge /Users/me/Documents/cover.pdf and
+/Users/me/Documents/report.pdf in that order. Save the result as
+/Users/me/Documents/final-report.pdf and report the exact output path.
+```
+
+Other examples:
+
+```text
+Use 1PDF to extract pages 2-5 from contract.pdf.
+Use 1PDF to search handbook.pdf for "cancellation policy" and include page numbers.
+Use 1PDF to remove metadata and annotations from public-copy.pdf.
+Use 1PDF to compare proposal-v1.pdf with proposal-v2.pdf.
+```
+
+Read the [complete AI client guide](docs/mcp-server.md) for ChatGPT desktop, Claude Desktop,
+Cursor, output paths, troubleshooting, and the difference between local PDF processing and
+information returned to an AI model.
 
 ## Popular workflows
 
@@ -104,18 +152,6 @@ See the [complete catalog with direct links](docs/tool-catalog.md) or use the ma
 
 Read [How 1PDF handles files](docs/privacy-model.md) before using AI with confidential,
 regulated, medical, legal, or financial documents.
-
-## Use 1PDF from an AI client
-
-The separate [`onepdf-mcp-server`](https://github.com/WendongAI/onepdf-mcp-server) project exposes
-PDF workflows to MCP-compatible clients. This handbook only documents the public integration:
-
-```bash
-codex mcp add 1pdf -- npx -y onepdf-mcp-server
-```
-
-See the [MCP setup guide](docs/mcp-server.md) for Codex, Claude Code, Claude Desktop, Cursor, and
-generic MCP clients.
 
 ## Contributing
 
