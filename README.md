@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/1pdf-guide-banner.svg" alt="1PDF Guide — practical PDF workflows with privacy-first tools" width="100%">
+  <img src="https://1pdf.best/opengraph-image" alt="1PDF Guide — practical PDF workflows with privacy-first tools" width="100%">
 </p>
 
 <p align="center">

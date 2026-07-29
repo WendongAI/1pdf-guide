@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/1pdf-guide-banner.svg" alt="1PDF Guide — 隐私优先的 PDF 实用工作流" width="100%">
+  <img src="https://1pdf.best/opengraph-image" alt="1PDF Guide — 隐私优先的 PDF 实用工作流" width="100%">
 </p>
 
 <p align="center">
