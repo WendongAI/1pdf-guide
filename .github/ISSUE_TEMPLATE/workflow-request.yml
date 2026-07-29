@@ -1,0 +1,34 @@
+name: Workflow guide request
+description: Suggest a practical PDF task that needs a recipe.
+title: "[Workflow]: "
+labels:
+  - documentation
+  - workflow
+body:
+  - type: input
+    id: outcome
+    attributes:
+      label: Desired outcome
+      placeholder: Prepare a court filing with continuous Bates numbers
+    validations:
+      required: true
+  - type: textarea
+    id: inputs
+    attributes:
+      label: Typical input and constraints
+      description: Describe the file types and constraints without attaching a real private document.
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current workaround
+      description: How do people complete this task today?
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety check
+      options:
+        - label: I have not included confidential files, personal data, credentials, or vulnerability details.
+          required: true
+

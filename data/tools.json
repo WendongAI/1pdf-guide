@@ -1,0 +1,701 @@
+{
+  "schema_version": "1.0",
+  "last_verified": "2026-07-29",
+  "website": "https://1pdf.best",
+  "repository_scope": "Public documentation and tool metadata; hosted application source code is not included.",
+  "totals": {
+    "all": 86,
+    "local": 82,
+    "ai": 4
+  },
+  "tools": [
+    {
+      "slug": "ai-summarize",
+      "name": "AI Summarize",
+      "category": "AI PDF Tools",
+      "kind": "ai",
+      "description": "Summarize long PDFs with AI. Get a clear overview, key points, decisions, risks, and next steps while the original file stays securely in your browser.",
+      "url": "https://1pdf.best/ai-summarize"
+    },
+    {
+      "slug": "ai-chat-with-pdf",
+      "name": "AI Chat with PDF",
+      "category": "AI PDF Tools",
+      "kind": "ai",
+      "description": "Chat with any PDF using AI and receive grounded answers with useful page references. Your original file stays local; only extracted text is sent on request.",
+      "url": "https://1pdf.best/ai-chat-with-pdf"
+    },
+    {
+      "slug": "ai-extract-info",
+      "name": "AI Extract Info",
+      "category": "AI PDF Tools",
+      "kind": "ai",
+      "description": "Extract dates, amounts, names, invoice details, and custom fields from a PDF into structured data with AI while the original file stays in your browser.",
+      "url": "https://1pdf.best/ai-extract-info"
+    },
+    {
+      "slug": "ai-translate-pdf",
+      "name": "AI Translate PDF",
+      "category": "AI PDF Tools",
+      "kind": "ai",
+      "description": "Translate complete PDF text into 15 languages with AI and page markers preserved. The original file stays local; only extracted text is sent.",
+      "url": "https://1pdf.best/ai-translate-pdf"
+    },
+    {
+      "slug": "merge-pdf",
+      "name": "Merge PDF",
+      "category": "Organize PDF",
+      "kind": "local",
+      "description": "Merge multiple PDF files into a single document in seconds. Free, unlimited, and private — your files never leave your browser. No signup required.",
+      "url": "https://1pdf.best/merge-pdf"
+    },
+    {
+      "slug": "split-pdf",
+      "name": "Split PDF",
+      "category": "Organize PDF",
+      "kind": "local",
+      "description": "Split a PDF into individual pages or extract page ranges. Fast, free and private — splitting happens in your browser, files are never uploaded.",
+      "url": "https://1pdf.best/split-pdf"
+    },
+    {
+      "slug": "extract-pages",
+      "name": "Extract Pages",
+      "category": "Organize PDF",
+      "kind": "local",
+      "description": "Extract specific pages or page ranges from any PDF into a new document. Free, private, in-browser processing — no uploads, no watermarks.",
+      "url": "https://1pdf.best/extract-pages"
+    },
+    {
+      "slug": "delete-pages",
+      "name": "Delete Pages",
+      "category": "Organize PDF",
+      "kind": "local",
+      "description": "Remove unwanted pages from a PDF in seconds. Free and private — deletion runs in your browser, so documents are never uploaded to a server.",
+      "url": "https://1pdf.best/delete-pages"
+    },
+    {
+      "slug": "rotate-pdf",
+      "name": "Rotate PDF",
+      "category": "Organize PDF",
+      "kind": "local",
+      "description": "Rotate PDF pages by 90, 180 or 270 degrees. Rotate all pages or selected ones. Free, private, in-browser — no uploads and no watermarks.",
+      "url": "https://1pdf.best/rotate-pdf"
+    },
+    {
+      "slug": "reverse-pages",
+      "name": "Reverse Pages",
+      "category": "Organize PDF",
+      "kind": "local",
+      "description": "Reverse the page order of a PDF with one click. Last page becomes first. Free, private, in-browser processing — your file never leaves your device.",
+      "url": "https://1pdf.best/reverse-pages"
+    },
+    {
+      "slug": "organize-pdf",
+      "name": "Organize PDF",
+      "category": "Organize PDF",
+      "kind": "local",
+      "description": "Reorder PDF pages into any sequence you need. Free, private and fast — organizing runs in your browser with no uploads and no signup.",
+      "url": "https://1pdf.best/organize-pdf"
+    },
+    {
+      "slug": "add-blank-page",
+      "name": "Add Blank Page",
+      "category": "Organize PDF",
+      "kind": "local",
+      "description": "Insert blank pages into a PDF at any position. Free and private — the page is added in your browser, your document is never uploaded.",
+      "url": "https://1pdf.best/add-blank-page"
+    },
+    {
+      "slug": "nup-pdf",
+      "name": "N-up PDF",
+      "category": "Organize PDF",
+      "kind": "local",
+      "description": "Place 2 or 4 PDF pages on a single sheet to save paper when printing. Choose your layout and download instantly — free, private, in-browser processing.",
+      "url": "https://1pdf.best/nup-pdf"
+    },
+    {
+      "slug": "combine-single-page",
+      "name": "Combine to Single Page",
+      "category": "Organize PDF",
+      "kind": "local",
+      "description": "Stitch all pages of a PDF into a single continuous long page — perfect for infinite-scroll viewing and chat-style reading. Free, private, local.",
+      "url": "https://1pdf.best/combine-single-page"
+    },
+    {
+      "slug": "divide-pages",
+      "name": "Divide Pages",
+      "category": "Organize PDF",
+      "kind": "local",
+      "description": "Cut each PDF page into two halves — top/bottom or left/right — doubling the page count. Free and private, processed locally in your browser.",
+      "url": "https://1pdf.best/divide-pages"
+    },
+    {
+      "slug": "posterize-pdf",
+      "name": "Posterize PDF",
+      "category": "Organize PDF",
+      "kind": "local",
+      "description": "Split each PDF page into a grid of tiles for poster printing on standard paper. Choose columns and rows — free, private, runs in your browser.",
+      "url": "https://1pdf.best/posterize-pdf"
+    },
+    {
+      "slug": "alternate-merge",
+      "name": "Alternate Merge",
+      "category": "Organize PDF",
+      "kind": "local",
+      "description": "Interleave pages from multiple PDFs — page 1 of each, then page 2 of each — into one document. Free and private, merged in your browser.",
+      "url": "https://1pdf.best/alternate-merge"
+    },
+    {
+      "slug": "grid-combine",
+      "name": "Grid Combine",
+      "category": "Organize PDF",
+      "kind": "local",
+      "description": "Tile pages from several PDF files onto grid sheets with your choice of columns and rows. Free and private — layout runs in your browser.",
+      "url": "https://1pdf.best/grid-combine"
+    },
+    {
+      "slug": "pdf-booklet",
+      "name": "PDF Booklet",
+      "category": "Organize PDF",
+      "kind": "local",
+      "description": "Turn any PDF into a print-ready booklet with correct saddle-stitch page imposition. Free and private — imposed locally in your browser.",
+      "url": "https://1pdf.best/pdf-booklet"
+    },
+    {
+      "slug": "fix-page-size",
+      "name": "Fix Page Size",
+      "category": "Organize PDF",
+      "kind": "local",
+      "description": "Make every PDF page the same size — A4, Letter or A3, portrait or landscape — with content scaled and centered. Free, private, in-browser.",
+      "url": "https://1pdf.best/fix-page-size"
+    },
+    {
+      "slug": "remove-blank-pages",
+      "name": "Remove Blank Pages",
+      "category": "Organize PDF",
+      "kind": "local",
+      "description": "Detect and delete truly blank PDF pages automatically — pages with no text, drawings or images. Free and private, processed in your browser.",
+      "url": "https://1pdf.best/remove-blank-pages"
+    },
+    {
+      "slug": "compare-pdfs",
+      "name": "Compare PDFs",
+      "category": "Organize PDF",
+      "kind": "local",
+      "description": "Pixel-compare two PDFs page by page and get a diff report with changed regions highlighted red. Free and private — runs entirely in your browser.",
+      "url": "https://1pdf.best/compare-pdfs"
+    },
+    {
+      "slug": "rotate-pdf-custom",
+      "name": "Rotate by Custom Degrees",
+      "category": "Organize PDF",
+      "kind": "local",
+      "description": "Rotate all or selected PDF pages by any angle from -359° to 359° and expand page bounds to prevent clipping. Free, private, and browser based.",
+      "url": "https://1pdf.best/rotate-pdf-custom"
+    },
+    {
+      "slug": "add-watermark",
+      "name": "Add Watermark",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Stamp a text watermark like DRAFT or CONFIDENTIAL on every PDF page. Free, private, in-browser — no uploads, no account, no watermarks on us.",
+      "url": "https://1pdf.best/add-watermark"
+    },
+    {
+      "slug": "add-page-numbers",
+      "name": "Add Page Numbers",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Insert page numbers into a PDF automatically — centered \"N / total\" format with custom start offset. Free, private, runs in your browser.",
+      "url": "https://1pdf.best/add-page-numbers"
+    },
+    {
+      "slug": "crop-pdf",
+      "name": "Crop PDF",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Trim unwanted margins from every PDF page by exact point values. Set top, bottom, left and right crop amounts — free and private, processed in your browser.",
+      "url": "https://1pdf.best/crop-pdf"
+    },
+    {
+      "slug": "flatten-pdf",
+      "name": "Flatten PDF",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Flatten PDF form fields and annotations into static page content so they can no longer be edited. Free and private — flattening runs locally in your browser.",
+      "url": "https://1pdf.best/flatten-pdf"
+    },
+    {
+      "slug": "view-metadata",
+      "name": "View Metadata",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Inspect the hidden metadata of any PDF — title, author, creator, dates and more. Results download as JSON. Free, private, analyzed in your browser.",
+      "url": "https://1pdf.best/view-metadata"
+    },
+    {
+      "slug": "edit-metadata",
+      "name": "Edit Metadata",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Change the title and author metadata of a PDF document. Update document properties in seconds — free, private, and processed entirely on your device.",
+      "url": "https://1pdf.best/edit-metadata"
+    },
+    {
+      "slug": "remove-metadata",
+      "name": "Remove Metadata",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Strip hidden metadata like author, creator and timestamps from a PDF before sharing. Free and private — cleaning runs locally in your browser.",
+      "url": "https://1pdf.best/remove-metadata"
+    },
+    {
+      "slug": "encrypt-pdf",
+      "name": "Encrypt PDF",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Password-protect a PDF so only people with the password can open it. Free encryption that runs locally in your browser — the file never leaves your device.",
+      "url": "https://1pdf.best/encrypt-pdf"
+    },
+    {
+      "slug": "decrypt-pdf",
+      "name": "Decrypt PDF",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Remove the password from a PDF you own by entering it once. Get an unlocked copy instantly — free, private, decrypted locally in your browser.",
+      "url": "https://1pdf.best/decrypt-pdf"
+    },
+    {
+      "slug": "repair-pdf",
+      "name": "Repair PDF",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Attempt to fix damaged or corrupt PDF files that refuse to open. Recover pages from broken documents — free, private, repaired in your browser.",
+      "url": "https://1pdf.best/repair-pdf"
+    },
+    {
+      "slug": "compress-pdf",
+      "name": "Compress PDF",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Shrink PDF file size with three quality levels, from smallest to best. Hit email attachment limits easily — free, private, compressed in your browser.",
+      "url": "https://1pdf.best/compress-pdf"
+    },
+    {
+      "slug": "linearize-pdf",
+      "name": "Linearize PDF",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Optimize any PDF for fast web view so page one displays while the rest is still downloading. Free and private — linearization runs in your browser.",
+      "url": "https://1pdf.best/linearize-pdf"
+    },
+    {
+      "slug": "remove-restrictions",
+      "name": "Remove Restrictions",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Unlock printing, copying and editing restrictions from PDFs you own — no password needed for owner-locked files. Free, private, runs in-browser.",
+      "url": "https://1pdf.best/remove-restrictions"
+    },
+    {
+      "slug": "add-header-footer",
+      "name": "Add Header & Footer",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Add custom headers and footers to every PDF page, with automatic page numbers via {page} and {total} placeholders. Free, private, in-browser.",
+      "url": "https://1pdf.best/add-header-footer"
+    },
+    {
+      "slug": "add-stamps",
+      "name": "Add Stamp",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Stamp labels like APPROVED, PAID or FINAL onto every PDF page as a red bordered seal in the corner. Free and private — stamping runs in-browser.",
+      "url": "https://1pdf.best/add-stamps"
+    },
+    {
+      "slug": "edit-bookmarks",
+      "name": "Edit Bookmarks",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Add, replace or clear the bookmark outline of any PDF with a simple page: title list. Free and private — editing runs entirely in your browser.",
+      "url": "https://1pdf.best/edit-bookmarks"
+    },
+    {
+      "slug": "table-of-contents",
+      "name": "Table of Contents",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Generate a printable table of contents page from your PDF bookmarks, with dotted leaders and correct page numbers. Free, private, in-browser.",
+      "url": "https://1pdf.best/table-of-contents"
+    },
+    {
+      "slug": "remove-annotations",
+      "name": "Remove Annotations",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Strip all comments, highlights, sticky notes, links and markup from a PDF in one click. Free and private — cleaning runs entirely in your browser.",
+      "url": "https://1pdf.best/remove-annotations"
+    },
+    {
+      "slug": "background-color",
+      "name": "Background Color",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Paint a solid background color behind every PDF page — sepia for reading, brand colors for handouts. Free, private, processed in your browser.",
+      "url": "https://1pdf.best/background-color"
+    },
+    {
+      "slug": "invert-colors",
+      "name": "Invert Colors",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Invert every color in a PDF to create a dark-mode version — white pages turn black, dark text turns light. Free and private, runs in-browser.",
+      "url": "https://1pdf.best/invert-colors"
+    },
+    {
+      "slug": "sanitize-pdf",
+      "name": "Sanitize PDF",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Scrub hidden metadata, embedded files, JavaScript and auto-run actions from a PDF before sharing. Free and private — sanitized in your browser.",
+      "url": "https://1pdf.best/sanitize-pdf"
+    },
+    {
+      "slug": "change-permissions",
+      "name": "Change Permissions",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Set printing, copying, editing and form-filling permissions on any PDF with AES-256 protection. Free and private — runs entirely in your browser.",
+      "url": "https://1pdf.best/change-permissions"
+    },
+    {
+      "slug": "add-attachments",
+      "name": "Add Attachments",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Embed any files — spreadsheets, images, source data — inside your PDF as attachments that travel with the document. Free, private, runs in-browser.",
+      "url": "https://1pdf.best/add-attachments"
+    },
+    {
+      "slug": "extract-attachments",
+      "name": "Extract Attachments",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Pull every embedded file out of a PDF and save the attachments individually with original names and contents. Free and private — runs in your browser.",
+      "url": "https://1pdf.best/extract-attachments"
+    },
+    {
+      "slug": "edit-attachments",
+      "name": "Edit Attachments",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "List, rename or delete embedded attachments inside any PDF without touching the pages. Free, private, and processed entirely in your browser.",
+      "url": "https://1pdf.best/edit-attachments"
+    },
+    {
+      "slug": "sign-pdf",
+      "name": "Sign PDF",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Stamp a handwritten signature image onto any pages of a PDF — choose position and size. Free and private: signing runs entirely in your browser.",
+      "url": "https://1pdf.best/sign-pdf"
+    },
+    {
+      "slug": "rasterize-pdf",
+      "name": "Rasterize PDF",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Convert every PDF page into a flat image inside a new PDF — locking text, redactions and annotations in place. Free, private, runs in-browser.",
+      "url": "https://1pdf.best/rasterize-pdf"
+    },
+    {
+      "slug": "form-filler",
+      "name": "Fill PDF Form",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Fill in PDF form fields right in your browser — text fields, checkboxes, dropdowns and radio buttons supported. Free, private, no uploads.",
+      "url": "https://1pdf.best/form-filler"
+    },
+    {
+      "slug": "form-creator",
+      "name": "Create PDF Form",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Add text fields and checkboxes to any PDF page to build your own fillable form. Free and private — everything runs locally in your browser.",
+      "url": "https://1pdf.best/form-creator"
+    },
+    {
+      "slug": "ocr-pdf",
+      "name": "OCR PDF",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Turn scanned PDFs into searchable, selectable documents with browser-based OCR. Free and private — large files take longer but never leave your device.",
+      "url": "https://1pdf.best/ocr-pdf"
+    },
+    {
+      "slug": "pdf-multi-tool",
+      "name": "PDF Multi Tool",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Delete pages, rotate the remaining document, add a watermark, and insert page numbers in one local PDF workflow. Free, private, and no uploads.",
+      "url": "https://1pdf.best/pdf-multi-tool"
+    },
+    {
+      "slug": "redact-pdf",
+      "name": "Redact PDF",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Permanently cover sensitive PDF text and remove the underlying selectable content. Private in-browser redaction with no file uploads.",
+      "url": "https://1pdf.best/redact-pdf"
+    },
+    {
+      "slug": "bates-number-pdf",
+      "name": "Bates Number PDF",
+      "category": "Edit PDF",
+      "kind": "local",
+      "description": "Add continuous, zero-padded Bates numbers with a custom prefix, suffix, start value, and position. Free, private browser processing.",
+      "url": "https://1pdf.best/bates-number-pdf"
+    },
+    {
+      "slug": "jpg-to-pdf",
+      "name": "JPG to PDF",
+      "category": "Convert to PDF",
+      "kind": "local",
+      "description": "Convert JPG images to PDF in seconds. Combine multiple photos into one document. Free, private — images never leave your browser.",
+      "url": "https://1pdf.best/jpg-to-pdf"
+    },
+    {
+      "slug": "png-to-pdf",
+      "name": "PNG to PDF",
+      "category": "Convert to PDF",
+      "kind": "local",
+      "description": "Convert PNG images to PDF with full quality. Merge multiple PNGs into a single document. Free, private — everything runs in your browser.",
+      "url": "https://1pdf.best/png-to-pdf"
+    },
+    {
+      "slug": "txt-to-pdf",
+      "name": "TXT to PDF",
+      "category": "Convert to PDF",
+      "kind": "local",
+      "description": "Convert plain text files to neatly formatted PDF documents with adjustable font size. Free and private — conversion happens in your browser.",
+      "url": "https://1pdf.best/txt-to-pdf"
+    },
+    {
+      "slug": "json-to-pdf",
+      "name": "JSON to PDF",
+      "category": "Convert to PDF",
+      "kind": "local",
+      "description": "Turn raw JSON data into a readable, formatted PDF document with indentation and structure preserved. Free, private — converted in your browser.",
+      "url": "https://1pdf.best/json-to-pdf"
+    },
+    {
+      "slug": "markdown-to-pdf",
+      "name": "Markdown to PDF",
+      "category": "Convert to PDF",
+      "kind": "local",
+      "description": "Render Markdown files to beautifully formatted PDF documents — headings, lists, code blocks and tables included. Free, private, runs in your browser.",
+      "url": "https://1pdf.best/markdown-to-pdf"
+    },
+    {
+      "slug": "webp-to-pdf",
+      "name": "WebP to PDF",
+      "category": "Convert to PDF",
+      "kind": "local",
+      "description": "Convert WebP images to a clean PDF document with one page per image, each sized to the picture. Free and private — files stay in your browser.",
+      "url": "https://1pdf.best/webp-to-pdf"
+    },
+    {
+      "slug": "heic-to-pdf",
+      "name": "HEIC to PDF",
+      "category": "Convert to PDF",
+      "kind": "local",
+      "description": "Turn iPhone HEIC photos into a shareable PDF with one page per picture at full quality. Free and private — conversion runs entirely in your browser.",
+      "url": "https://1pdf.best/heic-to-pdf"
+    },
+    {
+      "slug": "svg-to-pdf",
+      "name": "SVG to PDF",
+      "category": "Convert to PDF",
+      "kind": "local",
+      "description": "Convert SVG vector graphics into PDF pages sized to the artwork — ideal for print shops and sharing. Free and private, processed in your browser.",
+      "url": "https://1pdf.best/svg-to-pdf"
+    },
+    {
+      "slug": "bmp-to-pdf",
+      "name": "BMP to PDF",
+      "category": "Convert to PDF",
+      "kind": "local",
+      "description": "Convert BMP bitmap images into a clean PDF with one page per picture at exact pixel size. Free and private — conversion runs in your browser.",
+      "url": "https://1pdf.best/bmp-to-pdf"
+    },
+    {
+      "slug": "tiff-to-pdf",
+      "name": "TIFF to PDF",
+      "category": "Convert to PDF",
+      "kind": "local",
+      "description": "Convert TIFF scans to PDF with full multi-page support — every page of a multi-page TIFF becomes a PDF page. Free, private, runs in-browser.",
+      "url": "https://1pdf.best/tiff-to-pdf"
+    },
+    {
+      "slug": "cbz-to-pdf",
+      "name": "CBZ to PDF",
+      "category": "Convert to PDF",
+      "kind": "local",
+      "description": "Convert CBZ comic archives into a readable PDF with pages in natural reading order, including JPG, PNG and WebP pages. Free, private, local.",
+      "url": "https://1pdf.best/cbz-to-pdf"
+    },
+    {
+      "slug": "email-to-pdf",
+      "name": "Email to PDF",
+      "category": "Convert to PDF",
+      "kind": "local",
+      "description": "Save EML email messages as printable PDFs with subject, sender, date, body and an attachment list. Free and private — parsed in your browser.",
+      "url": "https://1pdf.best/email-to-pdf"
+    },
+    {
+      "slug": "psd-to-pdf",
+      "name": "PSD to PDF",
+      "category": "Convert to PDF",
+      "kind": "local",
+      "description": "Convert Photoshop PSD files into shareable PDFs using the flattened preview — no Photoshop needed. Free and private, processed in your browser.",
+      "url": "https://1pdf.best/psd-to-pdf"
+    },
+    {
+      "slug": "image-to-pdf",
+      "name": "Image to PDF",
+      "category": "Convert to PDF",
+      "kind": "local",
+      "description": "Combine JPG, PNG, WebP, HEIC, SVG, BMP, TIFF, or PSD images into one PDF in your chosen order. Free, private, and processed locally.",
+      "url": "https://1pdf.best/image-to-pdf"
+    },
+    {
+      "slug": "rtf-to-pdf",
+      "name": "RTF to PDF",
+      "category": "Convert to PDF",
+      "kind": "local",
+      "description": "Convert an RTF document to a clean, readable PDF while keeping common text, paragraphs, tabs, and punctuation. Free, private, and browser based.",
+      "url": "https://1pdf.best/rtf-to-pdf"
+    },
+    {
+      "slug": "html-to-pdf",
+      "name": "HTML to PDF",
+      "category": "Convert to PDF",
+      "kind": "local",
+      "description": "Convert a local HTML file into a clean readable PDF without running scripts or uploading content. Free, private, browser-based processing.",
+      "url": "https://1pdf.best/html-to-pdf"
+    },
+    {
+      "slug": "pdf-to-jpg",
+      "name": "PDF to JPG",
+      "category": "Convert from PDF",
+      "kind": "local",
+      "description": "Convert PDF pages to JPG images at your chosen resolution. Each page becomes a separate image — free, private, rendered locally in your browser.",
+      "url": "https://1pdf.best/pdf-to-jpg"
+    },
+    {
+      "slug": "pdf-to-png",
+      "name": "PDF to PNG",
+      "category": "Convert from PDF",
+      "kind": "local",
+      "description": "Export PDF pages as crisp PNG images with lossless quality. Ideal for text-heavy pages and diagrams — free, private, rendered in your browser.",
+      "url": "https://1pdf.best/pdf-to-png"
+    },
+    {
+      "slug": "pdf-to-webp",
+      "name": "PDF to WebP",
+      "category": "Convert from PDF",
+      "kind": "local",
+      "description": "Convert PDF pages to modern WebP images — smaller than JPG at similar quality. Perfect for websites. Free, private, rendered in your browser.",
+      "url": "https://1pdf.best/pdf-to-webp"
+    },
+    {
+      "slug": "pdf-to-greyscale",
+      "name": "PDF to Greyscale",
+      "category": "Convert from PDF",
+      "kind": "local",
+      "description": "Convert a color PDF to black-and-white greyscale for cheaper printing and smaller files. Free and private — conversion runs locally in your browser.",
+      "url": "https://1pdf.best/pdf-to-greyscale"
+    },
+    {
+      "slug": "pdf-to-json",
+      "name": "PDF to JSON",
+      "category": "Convert from PDF",
+      "kind": "local",
+      "description": "Extract the text of a PDF into structured JSON — page by page. Perfect for data pipelines and analysis. Free, private, extracted in your browser.",
+      "url": "https://1pdf.best/pdf-to-json"
+    },
+    {
+      "slug": "pdf-to-txt",
+      "name": "PDF to TXT",
+      "category": "Convert from PDF",
+      "kind": "local",
+      "description": "Extract all text from any PDF into a plain TXT file you can edit, search or archive. Free and private — conversion runs entirely in your browser.",
+      "url": "https://1pdf.best/pdf-to-txt"
+    },
+    {
+      "slug": "extract-images",
+      "name": "Extract Images",
+      "category": "Convert from PDF",
+      "kind": "local",
+      "description": "Pull every embedded image out of a PDF and download them as individual PNG files. Free and private — extraction runs entirely in your browser.",
+      "url": "https://1pdf.best/extract-images"
+    },
+    {
+      "slug": "pdf-to-zip",
+      "name": "PDF to ZIP",
+      "category": "Convert from PDF",
+      "kind": "local",
+      "description": "Split a PDF into individual single-page PDF files and download them all at once in a ZIP archive. Free and private — runs in your browser.",
+      "url": "https://1pdf.best/pdf-to-zip"
+    },
+    {
+      "slug": "pdf-to-bmp",
+      "name": "PDF to BMP",
+      "category": "Convert from PDF",
+      "kind": "local",
+      "description": "Turn every PDF page into a high-quality BMP bitmap image at the resolution you choose. Free and private — conversion runs entirely in your browser.",
+      "url": "https://1pdf.best/pdf-to-bmp"
+    },
+    {
+      "slug": "pdf-to-tiff",
+      "name": "PDF to TIFF",
+      "category": "Convert from PDF",
+      "kind": "local",
+      "description": "Convert PDF pages to TIFF images for archiving, fax and print workflows. Choose your DPI — free, private, and processed entirely in your browser.",
+      "url": "https://1pdf.best/pdf-to-tiff"
+    },
+    {
+      "slug": "pdf-to-pdfa",
+      "name": "PDF to PDF/A",
+      "category": "Convert from PDF",
+      "kind": "local",
+      "description": "Give your PDF archival-style packaging with PDF/A identification metadata for long-term storage systems. Free and private — runs in your browser.",
+      "url": "https://1pdf.best/pdf-to-pdfa"
+    },
+    {
+      "slug": "extract-tables",
+      "name": "Extract Tables",
+      "category": "Convert from PDF",
+      "kind": "local",
+      "description": "Pull table data out of PDF pages into CSV spreadsheets you can open in Excel or Google Sheets. Free and private — extraction runs in-browser.",
+      "url": "https://1pdf.best/extract-tables"
+    },
+    {
+      "slug": "page-dimensions",
+      "name": "PDF Page Dimensions",
+      "category": "Convert from PDF",
+      "kind": "local",
+      "description": "Inspect every page of a PDF: exact dimensions in points, inches and mm, plus rotation and orientation, exported as JSON and CSV reports. Free.",
+      "url": "https://1pdf.best/page-dimensions"
+    },
+    {
+      "slug": "pdf-to-markdown",
+      "name": "PDF to Markdown",
+      "category": "Convert from PDF",
+      "kind": "local",
+      "description": "Extract PDF text into clean, page-labelled Markdown with heading and list detection. Free private conversion that runs entirely in your browser.",
+      "url": "https://1pdf.best/pdf-to-markdown"
+    }
+  ]
+}

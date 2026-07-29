@@ -1,0 +1,36 @@
+name: Documentation correction
+description: Report an inaccurate step, broken link, or unclear explanation.
+title: "[Docs]: "
+labels:
+  - documentation
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Documentation page
+      description: Link to the page or recipe that needs correction.
+      placeholder: https://github.com/WendongAI/1pdf-guide/blob/main/...
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is inaccurate or unclear?
+      description: Do not include private documents, credentials, or security details.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Suggested correction
+      description: Explain the wording or steps you recommend.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety check
+      options:
+        - label: I have not included confidential files, personal data, credentials, or vulnerability details.
+          required: true
+

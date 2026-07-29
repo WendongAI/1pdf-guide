@@ -1,0 +1,80 @@
+<p align="center">
+  <img src="assets/1pdf-guide-banner.svg" alt="1PDF Guide — 隐私优先的 PDF 实用工作流" width="100%">
+</p>
+
+<p align="center">
+  <strong>一份开放的 1PDF 使用手册，帮助你完成常见 PDF 任务。</strong><br>
+  无需安装软件，即可合并、拆分、转换、编辑、OCR、签名、对比和理解 PDF。
+</p>
+
+<p align="center">
+  <a href="https://1pdf.best">打开 1PDF</a>
+  ·
+  <a href="docs/tool-catalog.md">浏览全部工具</a>
+  ·
+  <a href="README.md">English</a>
+</p>
+
+> [!IMPORTANT]
+> 本仓库只包含 [1PDF](https://1pdf.best) 的开放文档、工作流教程和公开工具元数据，
+> **不包含 1PDF 网站应用的源代码**。本仓库内容采用开放许可，线上应用是独立产品。
+
+## 为什么建立这个仓库
+
+真实的 PDF 需求通常不是简单的“编辑文件”，而是把文档压缩到邮件大小、提取部分页面、
+让扫描件可搜索、删除隐私元数据，或者把不同格式整理成可靠的 PDF。本仓库把这些需求
+整理成可以重复操作的具体流程。
+
+- 从任务出发，而不是只罗列功能名称。
+- 每个工具提供直达链接，不让用户重新寻找入口。
+- 明确说明处理发生在哪里，以及哪些数据可能离开设备。
+- 接受教程修正、翻译、无障碍改进和新工作流建议。
+
+## 快速开始
+
+1. 从下方教程中选择任务，或者打开[完整工具目录](docs/tool-catalog.md)。
+2. 进入对应的 1PDF 工具，选择本地文件并设置参数。
+3. 执行任务并下载结果。
+
+本地浏览器工具无需注册账号。
+
+## 当前覆盖范围
+
+目前公开目录包括 **82 个本地浏览器工具**和 **4 个需要用户主动触发的 AI 工具**：
+
+| 分类 | 数量 | 示例 |
+| --- | ---: | --- |
+| Organize PDF | 19 | 合并、拆分、重排、小册子、对比 |
+| Edit PDF | 33 | 水印、压缩、签名、OCR、脱敏 |
+| Convert to PDF | 16 | 图片、Markdown、HTML、邮件、RTF |
+| Convert from PDF | 14 | JPG、PNG、文本、表格、Markdown |
+| AI PDF Tools | 4 | 摘要、问答、信息提取、翻译 |
+
+请查看[完整工具目录](docs/tool-catalog.md)和机器可读的
+[`data/tools.json`](data/tools.json)。
+
+## 隐私边界
+
+| 工作流 | 原始 PDF | 会发送到设备外的数据 |
+| --- | --- | --- |
+| 本地浏览器工具 | 保留在浏览器中 | 文档处理不发送文件 |
+| AI PDF 工具 | 保留在浏览器中 | 用户主动运行后发送提取文本、指令和有限对话上下文 |
+
+处理机密、受监管、医疗、法律或财务文件之前，请阅读
+[文件处理与隐私说明](docs/privacy-model.md)。
+
+## 参与贡献
+
+欢迎修正错误步骤或失效链接、增加实用工作流、改善可访问性、翻译教程，以及提出新的
+文档需求。提交 Pull Request 前请阅读 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+如果这份手册对你有帮助，可以 Star 本仓库，方便以后找到并关注新教程。
+
+## 许可与产品边界
+
+本仓库中的文档和公开元数据采用
+[Creative Commons Attribution 4.0 International](LICENSE) 许可。
+
+该许可只覆盖本仓库内容，不包含未在此公开的 1PDF 网站应用源码，也不授予对 1PDF
+名称和视觉标识的使用权。
+

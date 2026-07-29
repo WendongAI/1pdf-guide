@@ -1,0 +1,11 @@
+{
+  "name": "1pdf-guide",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Open documentation and workflow recipes for 1PDF",
+  "scripts": {
+    "check": "node scripts/validate.mjs"
+  },
+  "license": "CC-BY-4.0"
+}
+
