@@ -9,6 +9,7 @@ const allowedExtensions = new Set([
   '.json',
   '.md',
   '.mjs',
+  '.png',
   '.svg',
   '.yml',
   '.yaml',
@@ -81,6 +82,7 @@ for (const file of textFiles) {
 
 const markdownFiles = files.filter((file) => extname(file) === '.md')
 const localLinkPattern = /\[[^\]]+\]\((?!https?:|mailto:|#)([^)#?]+)(?:#[^)]+)?\)/g
+const localImagePattern = /<img\s+[^>]*src=["'](?!https?:|data:)([^"'#?]+)(?:[?#][^"']*)?["'][^>]*>/gi
 for (const file of markdownFiles) {
   const content = await readFile(file, 'utf8')
   for (const match of content.matchAll(localLinkPattern)) {
@@ -89,6 +91,14 @@ for (const file of markdownFiles) {
       await stat(target)
     } catch {
       fail(`Broken local link in ${relative(root, file)}: ${match[1]}`)
+    }
+  }
+  for (const match of content.matchAll(localImagePattern)) {
+    const target = resolve(dirname(file), decodeURIComponent(match[1]))
+    try {
+      await stat(target)
+    } catch {
+      fail(`Broken local image in ${relative(root, file)}: ${match[1]}`)
     }
   }
 }
