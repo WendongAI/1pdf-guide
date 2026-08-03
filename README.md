@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://1pdf.best/opengraph-image" alt="1PDF Guide — practical PDF workflows with privacy-first tools" width="100%">
+  <img src="assets/1pdf-guide-banner.png" alt="1PDF Guide — practical PDF workflows with privacy-first tools" width="100%">
 </p>
 
 <p align="center">
@@ -27,6 +27,31 @@
   <a href="README.zh-CN.md">简体中文</a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/WendongAI/1pdf-guide/stargazers"><strong>⭐ Star this guide if it saves you time — it helps more people discover privacy-first PDF workflows.</strong></a>
+</p>
+
+## Choose your path
+
+| I want to… | Best starting point | What happens to my files? |
+| --- | --- | --- |
+| Use a PDF tool in my browser | [Open 1PDF](https://1pdf.best) | Original files stay in the browser for local tools |
+| Give my AI assistant PDF capabilities | [Install the 1PDF MCP server](#30-second-ai-setup) | The MCP server works with files at paths you explicitly provide |
+
+### 30-second AI setup
+
+<p align="center">
+  <img src="assets/mcp-quickstart.png" alt="Install 1PDF MCP in Codex and merge PDFs with natural language" width="100%">
+</p>
+
+```bash
+codex mcp add 1pdf -- npx -y onepdf-mcp-server
+```
+
+Restart Codex and ask: `Use 1PDF to merge cover.pdf and report.pdf into final-report.pdf.`
+
+Using Claude Code instead? Run `claude mcp add 1pdf -- npx -y onepdf-mcp-server`.
+
 > [!IMPORTANT]
 > This repository contains open documentation, workflow recipes, and public tool metadata for
 > [1PDF](https://1pdf.best). It does **not** contain the source code of the 1PDF web application.
@@ -47,7 +72,7 @@ workflows.
 - **Improve the guide together.** Corrections, clearer recipes, translations, and accessibility
   improvements are welcome.
 
-## Quick start
+## Browser quick start
 
 1. Pick a workflow below or search the [complete tool catalog](docs/tool-catalog.md).
 2. Open the linked 1PDF tool and choose the required local file or files.

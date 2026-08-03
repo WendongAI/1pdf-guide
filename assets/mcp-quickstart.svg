@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Give your AI 97 PDF operations in 30 seconds</title>
+  <desc id="desc">A terminal-style demonstration of installing the 1PDF MCP server in Codex and merging two PDF files.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080a12"/>
+      <stop offset="0.55" stop-color="#12142a"/>
+      <stop offset="1" stop-color="#28104d"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#d946ef"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="32"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="675" rx="32" fill="url(#background)"/>
+  <circle cx="1050" cy="110" r="150" fill="#7c3aed" opacity=".16" filter="url(#glow)"/>
+  <circle cx="120" cy="600" r="160" fill="#2563eb" opacity=".12" filter="url(#glow)"/>
+
+  <g transform="translate(70 55)">
+    <rect width="62" height="62" rx="16" fill="#6d28d9"/>
+    <text x="31" y="43" text-anchor="middle" fill="#fff" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="700">1</text>
+    <text x="82" y="42" fill="#f8fafc" font-family="Inter,Arial,sans-serif" font-size="31" font-weight="700">1PDF MCP</text>
+  </g>
+
+  <text x="70" y="178" fill="url(#brand)" font-family="Inter,Arial,sans-serif" font-size="48" font-weight="750">Give your AI 97 PDF operations.</text>
+  <text x="70" y="224" fill="#aeb8cc" font-family="Inter,Arial,sans-serif" font-size="25">One command. Natural language. Files stay on your machine.</text>
+
+  <g transform="translate(70 268)">
+    <rect width="1060" height="300" rx="22" fill="#080a10" stroke="#5b6380" stroke-opacity=".6" stroke-width="2"/>
+    <rect width="1060" height="48" rx="22" fill="#171a27"/>
+    <rect y="25" width="1060" height="23" fill="#171a27"/>
+    <circle cx="27" cy="24" r="7" fill="#fb7185"/>
+    <circle cx="51" cy="24" r="7" fill="#fbbf24"/>
+    <circle cx="75" cy="24" r="7" fill="#4ade80"/>
+    <text x="530" y="31" text-anchor="middle" fill="#8d96aa" font-family="Inter,Arial,sans-serif" font-size="15">Terminal</text>
+
+    <g font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="21">
+      <text x="30" y="92" fill="#7dd3fc">$</text>
+      <text x="55" y="92" fill="#e5e7eb">codex mcp add 1pdf -- npx -y onepdf-mcp-server</text>
+      <text x="30" y="134" fill="#86efac">✓ Added MCP server '1pdf'.</text>
+      <text x="30" y="190" fill="#c4b5fd">›</text>
+      <text x="55" y="190" fill="#e5e7eb">Merge cover.pdf and report.pdf into final-report.pdf.</text>
+      <text x="30" y="238" fill="#86efac">✓ Saved final-report.pdf</text>
+      <rect x="316" y="219" width="12" height="24" fill="#a7f3d0" opacity=".85"/>
+    </g>
+  </g>
+
+  <g transform="translate(70 606)" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="600">
+    <text fill="#c7d2fe">Codex</text>
+    <text x="85" fill="#64748b">•</text>
+    <text x="110" fill="#ddd6fe">Claude Code</text>
+    <text x="260" fill="#64748b">•</text>
+    <text x="285" fill="#f5d0fe">ChatGPT Desktop</text>
+    <text x="482" fill="#64748b">•</text>
+    <text x="507" fill="#bae6fd">Cursor</text>
+    <text x="1060" text-anchor="end" fill="#aeb8cc">1pdf.best</text>
+  </g>
+</svg>

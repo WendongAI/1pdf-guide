@@ -1,6 +1,6 @@
 {
   "name": "1pdf-guide",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Open documentation and workflow recipes for 1PDF",
   "scripts": {
@@ -8,4 +8,3 @@
   },
   "license": "CC-BY-4.0"
 }
-
